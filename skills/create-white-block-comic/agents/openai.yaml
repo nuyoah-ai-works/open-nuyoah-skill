@@ -1,0 +1,4 @@
+interface:
+  display_name: "白色软块双格漫画"
+  short_description: "创建专属白色软块角色，并把内容转成上下双格荒诞漫画"
+  default_prompt: "使用 $create-white-block-comic 创建我的专属角色，并把这段故事做成上下双格漫画。"

@@ -1,0 +1,44 @@
+{
+  "fallback_positive_concepts": [
+    "white_block_comic"
+  ],
+  "positive_concepts": {
+    "white_block_comic": {
+      "weight": 1.0,
+      "phrases": [
+        "create-white-block-comic",
+        "白色软块",
+        "白色软块角色",
+        "白色块角色",
+        "粗黑断线",
+        "上下双格",
+        "上下两格漫画",
+        "荒诞双格图",
+        "固定角色",
+        "角色锁定",
+        "身份锚点",
+        "独立情绪资产",
+        "文字在每一格上方"
+      ]
+    }
+  },
+  "negative_concepts": {
+    "other_visual_task": {
+      "weight": 1.0,
+      "exclusive": true,
+      "phrases": [
+        "写实电影海报",
+        "真人写真",
+        "换背景",
+        "只分析",
+        "不要生成",
+        "不使用白色块角色",
+        "不要白色块角色",
+        "普通四格漫画",
+        "宠物漫画",
+        "信息图",
+        "总结成两句话"
+      ]
+    }
+  }
+}

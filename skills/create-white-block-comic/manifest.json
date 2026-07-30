@@ -1,0 +1,22 @@
+{
+  "name": "create-white-block-comic",
+  "version": "1.0.0",
+  "owner": "Open Nuyoah Skill maintainers",
+  "updated_at": "2026-07-30",
+  "status": "active",
+  "maturity_tier": "library",
+  "lifecycle_stage": "library",
+  "context_budget_tier": "production",
+  "review_cadence": "quarterly",
+  "target_platforms": [
+    "openai",
+    "generic",
+    "agent-skills-compatible"
+  ],
+  "factory_components": [
+    "references",
+    "scripts",
+    "evals",
+    "tests"
+  ]
+}

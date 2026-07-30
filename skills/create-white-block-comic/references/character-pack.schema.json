@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "White Block Comic Character Pack",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "character_id",
+    "display_name",
+    "style_id",
+    "status",
+    "identity"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "character_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "display_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "style_id": {
+      "const": "white-block-comic-v1"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "adopted"
+      ]
+    },
+    "identity": {
+      "$ref": "#/$defs/slot"
+    },
+    "anchors": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/slot"
+      }
+    },
+    "emotions": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/slot"
+      }
+    }
+  },
+  "$defs": {
+    "slot": {
+      "type": "object",
+      "required": [
+        "active_version",
+        "versions"
+      ],
+      "properties": {
+        "active_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "versions": {
+          "type": "array"
+        }
+      }
+    }
+  }
+}

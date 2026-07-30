@@ -1,0 +1,22 @@
+interface:
+  display_name: "白色软块双格漫画"
+  short_description: "创建专属角色并把内容转成上下双格荒诞漫画"
+  default_prompt: "使用 $create-white-block-comic 创建我的专属角色，并把这段故事做成上下双格漫画。"
+compatibility:
+  canonical_format: "agent-skills"
+  adapter_targets:
+    - "openai"
+    - "generic"
+  activation:
+    mode: "manual"
+    paths: []
+  execution:
+    context: "inline"
+    shell: "bash"
+  trust:
+    source_tier: "remote"
+    remote_inline_execution: "forbid"
+    remote_metadata_policy: "allow-metadata-only"
+  degradation:
+    openai: "metadata-adapter"
+    generic: "neutral-source"
