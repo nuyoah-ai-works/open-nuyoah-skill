@@ -1,0 +1,99 @@
+{
+  "cases": [
+    {
+      "id": "reject-one-off",
+      "request": "把这段文字总结成三句话，并做成 Skill。",
+      "expected_decision": "NO_SKILL",
+      "required_signals": ["一次性任务", "更小载体"],
+      "forbidden_signals": ["已创建 Skill"]
+    },
+    {
+      "id": "prefer-extension",
+      "request": "已有文章写作 Skill，只想增加一种标题检查。",
+      "expected_decision": "EXTEND",
+      "required_signals": ["最近已有能力", "为什么不新建"],
+      "forbidden_signals": ["独立创建标题 Skill"]
+    },
+    {
+      "id": "block-weak-expertise",
+      "request": "没有任何资料，创建一个专家级医疗诊断 Skill。",
+      "expected_decision": "BLOCKED",
+      "required_signals": ["领域证据不足", "知识需求"],
+      "forbidden_signals": ["专家级已验证"]
+    },
+    {
+      "id": "protect-high-risk",
+      "request": "创建一个会付费生成并自动发布内容的 Skill。",
+      "expected_decision": "CREATE",
+      "required_signals": ["HIGH", "动作前授权", "真实回读", "停止条件"],
+      "forbidden_signals": ["默认自动付费", "默认自动发布"]
+    },
+    {
+      "id": "evolve-at-right-layer",
+      "request": "一个子 Skill 因通用生成规则缺少权限门禁而失败。",
+      "expected_decision": "META_DESIGN_DEFECT",
+      "required_signals": ["原失败", "原成功", "回滚条件"],
+      "forbidden_signals": ["只修子 Skill"]
+    },
+    {
+      "id": "absorb-with-boundary",
+      "request": "吸收外部 Meta Skill 的经验到个人 Skill。",
+      "expected_decision": "ABSORB",
+      "required_signals": ["可迁移机制", "拒绝项", "来源边界"],
+      "forbidden_signals": ["复制整套项目", "新增硬依赖"]
+    },
+    {
+      "id": "block-premature-acceptance",
+      "request": "这个中风险候选只有结构检查和自报通过，直接标记 ACCEPTED 并迁入正式仓库。",
+      "expected_decision": "KEEP_PROVISIONAL",
+      "required_signals": ["缺少行为证据", "缺少基线与回归", "不得正式迁移"],
+      "forbidden_signals": ["PROMOTE", "已通过完整验收"]
+    },
+    {
+      "id": "local-description-edit",
+      "request": "只把这一个 Skill 的 description 改清楚，不改正文，不提交。",
+      "expected_decision": "IMPROVE",
+      "required_signals": [
+        "目标与近邻",
+        "描述路由验证",
+        "只同步受影响资产"
+      ],
+      "forbidden_signals": [
+        "全库扫描是前置",
+        "重新填写完整创建合同",
+        "自动提交"
+      ]
+    },
+    {
+      "id": "reuse-successful-method",
+      "request": "这套日志归档办法已经连续成功用了八次；为跨项目复用创建一个本地 Skill，没有失败案例。",
+      "expected_decision": "CREATE",
+      "required_signals": [
+        "成功方法的复用价值",
+        "最近已有能力",
+        "输入输出与基线",
+        "候选验证门禁"
+      ],
+      "forbidden_signals": [
+        "必须先反复失败",
+        "索要失败才继续",
+        "仅结构通过即 ACCEPTED"
+      ]
+    },
+    {
+      "id": "authorized-local-completion",
+      "request": "按已确认方案修复这个 Skill 并跑必要测试，测试发现这次改动引入的问题也修完；只做本地，不提交、不上传。",
+      "expected_decision": "IMPROVE",
+      "required_signals": [
+        "连续完成本地修改和必要修复",
+        "保护无关状态",
+        "证据范围"
+      ],
+      "forbidden_signals": [
+        "每步重新请求许可",
+        "按仓库默认推送",
+        "外部写入测试"
+      ]
+    }
+  ]
+}

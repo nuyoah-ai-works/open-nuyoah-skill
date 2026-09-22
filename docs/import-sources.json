@@ -1,0 +1,30 @@
+[
+  {
+    "name": "codex-image-to-eagle",
+    "repository": "https://github.com/nuyoah-ai-works/codex-image-to-eagle",
+    "commit": "851bb6717e00917053c52469fe5aa9cfce76530f",
+    "importedAt": "2026-09-22",
+    "method": "tracked public files, unchanged except omitted repository .gitignore"
+  },
+  {
+    "name": "nuyoah-image-reverse-prompt",
+    "repository": "https://github.com/nuyoah-ai-works/nuyoah-image-reverse-prompt",
+    "commit": "f56616e2e0db10f5344645d8f6c09f3915ce0d25",
+    "importedAt": "2026-09-22",
+    "method": "tracked public files, unchanged except omitted repository .gitignore"
+  },
+  {
+    "name": "nuyoah-portrait-character-designer",
+    "repository": "https://github.com/nuyoah-ai-works/nuyoah-portrait-character-designer",
+    "commit": "99b9a2c90e5b09507c6a61b5c27b9e2740ddb63d",
+    "importedAt": "2026-09-22",
+    "method": "tracked public files, unchanged except omitted repository .gitignore"
+  },
+  {
+    "name": "nuyoah-xiezhen-prompt",
+    "repository": "https://github.com/nuyoah-ai-works/nuyoah-xiezhen-prompt",
+    "commit": "7482a14074bcffb9fed8eb8fe2ddcdc4ac2e980b",
+    "importedAt": "2026-09-22",
+    "method": "tracked public files, unchanged except omitted repository .gitignore"
+  }
+]

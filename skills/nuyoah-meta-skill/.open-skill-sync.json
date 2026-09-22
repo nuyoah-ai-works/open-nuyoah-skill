@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "repository": "nuyoah-ai-works/nuyoah-open-skill",
+  "skill": "nuyoah-meta-skill",
+  "files": {
+    "LICENSE": "b5fde44b81590f0f06dd9d1af6a13a79eb322ba219c2578369f5b258fdf07e9b",
+    "README.md": "a90ef0999ccfd3490e8423b9761ae9ea34457635f1fc80d62b4560314046187b",
+    "SKILL.md": "87ce5a566824eaec2b86dab0cca5d672ae54a0c33ebb07dd6bd442cbd0330e67",
+    "SOURCE.md": "b372006c35be8c8a494f94ff75ba0cab6656245eebc4d83da34eb478f09a7b62",
+    "THIRD_PARTY_NOTICES.md": "fa06284d29ded9bd5042616c97db771e30b5526a46f3829fd7c2ead0fd862e94",
+    "agents/openai.yaml": "f6541fc9374ba872bf9c578f3ad5098b850a5809d6986a70293e8fd35840f268",
+    "evals/behavior_cases.json": "23695e66812200ac6b3deb5cfab7fe8c35b3ab0778ca722c26ec9475d0998e17",
+    "evals/trigger_cases.json": "a2fd370d2f044f459bca4b9293419362edfa7536a85894a1c9a8dc2fc1b340fa",
+    "manifest.json": "9943d461827a8709adf4f33fc12e88277c755e095ff40b9597d8a4abbd152b4d",
+    "references/absorption-and-ownership.md": "84c2b5c6dcd1cc6942b45a474c3d13336690cff9263afeec5e675f0fa3eb88aa",
+    "references/candidate-acceptance.md": "e7b1be4567a2df7b04bec55c472b72d379b8b84e8e7b3188e05dba0d96c0b809",
+    "references/design-and-create.md": "fdbaa57cc92c953fa80f28501695a83c82a4b9e2173b3237d170855686ee52d8",
+    "references/maintenance-and-validation.md": "6e2452442276e122c00104e7a1e8a06de998d2c039955b953df4babe71f7e30a",
+    "references/skill-engineering.md": "53d125e6ac1c2b39224359362764dc1e2a32b8d4aa55202c37b865624a5363a8",
+    "scripts/check_candidate_acceptance.py": "d173b333584173cff35b634624bd8423f7ae23c93618f9fecc8d777158486683"
+  }
+}

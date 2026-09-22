@@ -1,0 +1,6 @@
+interface:
+  display_name: "南鸢 Meta Skill"
+  short_description: "设计、创建、审计、改进和验证个人 Skills"
+  default_prompt: "Use $nuyoah-meta-skill to turn this repeated need into the smallest verifiable Skill."
+policy:
+  allow_implicit_invocation: true

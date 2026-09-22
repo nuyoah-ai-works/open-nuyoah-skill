@@ -1,0 +1,142 @@
+{
+  "should_trigger": [
+    {
+      "id": "meta-create",
+      "text": "帮我把这套重复工作做成一个可验证的 Skill。",
+      "expected_primary": "nuyoah-meta-skill",
+      "must_not_route": ["skill-installer", "plugin-creator"]
+    },
+    {
+      "id": "meta-audit",
+      "text": "审计这个 SKILL.md 的触发、输出和证据是否可靠。",
+      "expected_primary": "nuyoah-meta-skill",
+      "must_not_route": []
+    },
+    {
+      "id": "meta-improve",
+      "text": "这个 Skill 经常误触发，修复并跑原案例回归。",
+      "expected_primary": "nuyoah-meta-skill",
+      "must_not_route": []
+    },
+    {
+      "id": "meta-validate",
+      "text": "验证这个 Skill 是只有结构正确，还是真的改善了行为。",
+      "expected_primary": "nuyoah-meta-skill",
+      "must_not_route": []
+    },
+    {
+      "id": "meta-absorb",
+      "text": "拆解这几个创建 Skill 的项目，提炼机制并更新我们自己的 Meta Skill。",
+      "expected_primary": "nuyoah-meta-skill",
+      "must_not_route": []
+    },
+    {
+      "id": "meta-sop",
+      "text": "判断这套 SOP 应该做成脚本还是 Skill，并给出最小实现。",
+      "expected_primary": "nuyoah-meta-skill",
+      "must_not_route": []
+    },
+    {
+      "id": "meta-evolve",
+      "text": "根据这次失败，判断要修子 Skill 还是它的生成规则。",
+      "expected_primary": "nuyoah-meta-skill",
+      "must_not_route": []
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "id": "plain-prompt",
+      "text": "把这段 Midjourney Prompt 优化得更有电影感。",
+      "expected_primary": "nuyoah-midjourney-prompt",
+      "must_not_route": ["nuyoah-meta-skill"]
+    },
+    {
+      "id": "writing",
+      "text": "帮我写一篇微信公众号文章。",
+      "expected_primary": "nuyoah-writer",
+      "must_not_route": ["nuyoah-meta-skill"]
+    },
+    {
+      "id": "research",
+      "text": "搜索最近一周的 AI 视频新闻。",
+      "expected_primary": "nuyoah-web-access",
+      "must_not_route": ["nuyoah-meta-skill"]
+    },
+    {
+      "id": "install",
+      "text": "把这个 GitHub Skill 安装到 Codex。",
+      "expected_primary": "skill-installer",
+      "must_not_route": ["nuyoah-meta-skill"]
+    },
+    {
+      "id": "plugin",
+      "text": "创建一个带 MCP 服务的 Codex 插件。",
+      "expected_primary": "plugin-creator",
+      "must_not_route": ["nuyoah-meta-skill"]
+    },
+    {
+      "id": "execute",
+      "text": "执行这段 Prompt，直接把最终文章给我。",
+      "expected_primary": "nuyoah-writer",
+      "must_not_route": ["nuyoah-meta-skill"]
+    }
+  ],
+  "near_neighbor": [
+    {
+      "id": "explain-skill",
+      "text": "用最简单的话解释什么是 Skill。",
+      "expected_primary": "general-answer",
+      "must_not_route": ["nuyoah-meta-skill"]
+    },
+    {
+      "id": "review-code",
+      "text": "审查这个 Python 项目的代码质量。",
+      "expected_primary": "code-review",
+      "must_not_route": ["nuyoah-meta-skill"]
+    },
+    {
+      "id": "design-template",
+      "text": "创建一个可复用的 Word 报告模板。",
+      "expected_primary": "template-creator",
+      "must_not_route": ["nuyoah-meta-skill"]
+    },
+    {
+      "id": "publish-skill",
+      "text": "把已经完成的 Skill 提交并推送到 GitHub。",
+      "expected_primary": "nuyoah-github-save",
+      "must_not_route": ["nuyoah-meta-skill"]
+    }
+  ],
+  "holdout": [
+    {
+      "id": "holdout-repeated-work",
+      "text": "我每周都要让 AI 整理同一种访谈记录，想把方法固定下来。",
+      "expected_primary": "nuyoah-meta-skill",
+      "must_not_route": []
+    },
+    {
+      "id": "holdout-carrier-choice",
+      "text": "这套流程反复出错，判断应该写规则、脚本还是做成 Skill。",
+      "expected_primary": "nuyoah-meta-skill",
+      "must_not_route": []
+    },
+    {
+      "id": "holdout-plain-prompt",
+      "text": "只把下面这段 Prompt 改得清楚一点，不要创建 Skill。",
+      "expected_primary": "general-answer",
+      "must_not_route": ["nuyoah-meta-skill"]
+    },
+    {
+      "id": "holdout-save",
+      "text": "这个 Skill 已经做完了，帮我保存到 GitHub。",
+      "expected_primary": "nuyoah-github-save",
+      "must_not_route": ["nuyoah-meta-skill"]
+    },
+    {
+      "id": "holdout-explain",
+      "text": "为什么 Skill 会被自动触发？简单解释一下。",
+      "expected_primary": "general-answer",
+      "must_not_route": ["nuyoah-meta-skill"]
+    }
+  ]
+}

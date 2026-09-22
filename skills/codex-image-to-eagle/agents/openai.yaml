@@ -1,0 +1,4 @@
+interface:
+  display_name: "南鸢 Codex 图片归档"
+  short_description: "把 Codex 生成图连同完整提示词归档到 Eagle"
+  default_prompt: "使用 $codex-image-to-eagle，把刚生成的图片和完整提示词保存到 Eagle。"
